@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>Aripi-Urbane | Protejăm Mediul Urban în Popesti-Leordeni</title>
+    <meta name="description" content="Aripi-Urbane este o organizație non-profit dedicată protejării mediului urban și sprijinirii comunității din Popesti-Leordeni prin proiecte de sustenabilitate, ecologizare și educație. Alătură-te nouă!" />
+    <meta name="keywords" content="ONG, non-profit, mediu, ecologie, dezvoltare comunitara, sustenabilitate, voluntariat, donatii, proiecte urbane, Popesti-Leordeni, Romania, Aripi-Urbane" />
+    <meta name="author" content="Aripi-Urbane" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.aripi-urbane.ro/" />
+    <meta property="og:title" content="Aripi-Urbane | Construim un Viitor Verde în Popesti-Leordeni" />
+    <meta property="og:description" content="Organizație non-profit dedicată protejării mediului urban și sprijinirii comunității din Popesti-Leordeni prin acțiuni sustenabile. Implică-te acum!" />
+    <meta property="og:image" content="https://res.cloudinary.com/diggchzqo/image/upload/v1756477237/logo_ynxb4a.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.aripi-urbane.ro/" />
+    <meta property="twitter:title" content="Aripi-Urbane | Construim un Viitor Verde în Popesti-Leordeni" />
+    <meta property="twitter:description" content="Organizație non-profit dedicată protejării mediului urban și sprijinirii comunității din Popesti-Leordeni prin acțiuni sustenabile. Implică-te acum!" />
+    <meta property="twitter:image" content="https://res.cloudinary.com/diggchzqo/image/upload/v1756477237/logo_ynxb4a.png" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        scroll-behavior: smooth;
+      }
+      .perspective-container {
+        perspective: 1000px;
+      }
+      .text-shadow-strong {
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+      }
+      @keyframes fade-in-up {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-card {
+        animation: fade-in-up 0.6s ease-out forwards;
+      }
+      
+      /* --- Interactive Mission & Values Animations (Mobile First) --- */
+
+      /* Default mobile animation: all elements fade and slide up */
+      @keyframes fade-in-center { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes fly-in-tl { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes fly-in-tr { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes fly-in-bl { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes fly-in-br { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+      /* Desktop overrides: Redefine keyframes for 3D animation on large screens */
+      @media (min-width: 1024px) {
+        @keyframes fade-in-center {
+          from { opacity: 0; transform: translateX(-50%) translateY(-50%) scale(0.9) translateZ(-50px); }
+          to { opacity: 1; transform: translateX(-50%) translateY(-50%) scale(1) translateZ(0); }
+        }
+        @keyframes fly-in-tl {
+          from { opacity: 0; transform: translateX(-50%) translateY(-50%) scale(0.5) translateZ(-300px); }
+          to { opacity: 1; transform: translateX(-170%) translateY(-170%) scale(1) translateZ(0); }
+        }
+        @keyframes fly-in-tr {
+          from { opacity: 0; transform: translateX(-50%) translateY(-50%) scale(0.5) translateZ(-300px); }
+          to { opacity: 1; transform: translateX(70%) translateY(-170%) scale(1) translateZ(0); }
+        }
+        @keyframes fly-in-bl {
+          from { opacity: 0; transform: translateX(-50%) translateY(-50%) scale(0.5) translateZ(-300px); }
+          to { opacity: 1; transform: translateX(-170%) translateY(70%) scale(1) translateZ(0); }
+        }
+        @keyframes fly-in-br {
+          from { opacity: 0; transform: translateX(-50%) translateY(-50%) scale(0.5) translateZ(-300px); }
+          to { opacity: 1; transform: translateX(70%) translateY(70%) scale(1) translateZ(0); }
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-50">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
